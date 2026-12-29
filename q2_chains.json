@@ -1,0 +1,152 @@
+{
+  "original": [
+    {
+      "height": 0,
+      "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "transactions": [],
+      "hash": "8b11aa3e1a59b3ae262c4010107c699b596c78477e2ff342e4361e4ed47dd211"
+    },
+    {
+      "height": 1,
+      "previous_hash": "8b11aa3e1a59b3ae262c4010107c699b596c78477e2ff342e4361e4ed47dd211",
+      "transactions": [
+        {
+          "id": "T1",
+          "from": "A",
+          "to": "B",
+          "amount": 50,
+          "nonce": 1
+        },
+        {
+          "id": "T2",
+          "from": "B",
+          "to": "C",
+          "amount": 60,
+          "nonce": 1
+        },
+        {
+          "id": "T4",
+          "from": "C",
+          "to": "A",
+          "amount": 35,
+          "nonce": 1
+        }
+      ],
+      "hash": "4c65a51b8ca6aa474bafa1b3ecff7d57863a27a5f4f645b51267066b12e66349"
+    },
+    {
+      "height": 2,
+      "previous_hash": "4c65a51b8ca6aa474bafa1b3ecff7d57863a27a5f4f645b51267066b12e66349",
+      "transactions": [
+        {
+          "id": "T7",
+          "from": "A",
+          "to": "C",
+          "amount": 40,
+          "nonce": 2
+        }
+      ],
+      "hash": "a6d0c8cdd5cf413c695f849921b514073a161246d950d8f9478cb0d686746a34"
+    }
+  ],
+  "edited": [
+    {
+      "height": 0,
+      "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "transactions": [],
+      "hash": "8b11aa3e1a59b3ae262c4010107c699b596c78477e2ff342e4361e4ed47dd211"
+    },
+    {
+      "height": 1,
+      "previous_hash": "8b11aa3e1a59b3ae262c4010107c699b596c78477e2ff342e4361e4ed47dd211",
+      "transactions": [
+        {
+          "id": "T1",
+          "from": "A",
+          "to": "B",
+          "amount": 500,
+          "nonce": 1
+        },
+        {
+          "id": "T2",
+          "from": "B",
+          "to": "C",
+          "amount": 60,
+          "nonce": 1
+        },
+        {
+          "id": "T4",
+          "from": "C",
+          "to": "A",
+          "amount": 35,
+          "nonce": 1
+        }
+      ],
+      "hash": "4c65a51b8ca6aa474bafa1b3ecff7d57863a27a5f4f645b51267066b12e66349"
+    },
+    {
+      "height": 2,
+      "previous_hash": "4c65a51b8ca6aa474bafa1b3ecff7d57863a27a5f4f645b51267066b12e66349",
+      "transactions": [
+        {
+          "id": "T7",
+          "from": "A",
+          "to": "C",
+          "amount": 40,
+          "nonce": 2
+        }
+      ],
+      "hash": "a6d0c8cdd5cf413c695f849921b514073a161246d950d8f9478cb0d686746a34"
+    }
+  ],
+  "recomputed": [
+    {
+      "height": 0,
+      "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "transactions": [],
+      "hash": "8b11aa3e1a59b3ae262c4010107c699b596c78477e2ff342e4361e4ed47dd211"
+    },
+    {
+      "height": 1,
+      "previous_hash": "8b11aa3e1a59b3ae262c4010107c699b596c78477e2ff342e4361e4ed47dd211",
+      "transactions": [
+        {
+          "id": "T1",
+          "from": "A",
+          "to": "B",
+          "amount": 500,
+          "nonce": 1
+        },
+        {
+          "id": "T2",
+          "from": "B",
+          "to": "C",
+          "amount": 60,
+          "nonce": 1
+        },
+        {
+          "id": "T4",
+          "from": "C",
+          "to": "A",
+          "amount": 35,
+          "nonce": 1
+        }
+      ],
+      "hash": "b1923c72282e187de24018d7789f3a225ba41c0f39c8e2a95f53284d994d8058"
+    },
+    {
+      "height": 2,
+      "previous_hash": "b1923c72282e187de24018d7789f3a225ba41c0f39c8e2a95f53284d994d8058",
+      "transactions": [
+        {
+          "id": "T7",
+          "from": "A",
+          "to": "C",
+          "amount": 40,
+          "nonce": 2
+        }
+      ],
+      "hash": "50c64ee0f59228ea3544b69c2f62b437eb45618605162e2b04c19c7f2b6df4e0"
+    }
+  ]
+}

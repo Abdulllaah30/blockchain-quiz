@@ -1,0 +1,5 @@
+seq,type,registrar,employer
+2,EVENT CHANGED,Issue C-102,Issue C-109
+2,AUTHORITY CHANGED,Registrar,Employer
+4,MISSING IN EMPLOYER,Issue C-103,-
+5,MISSING IN REGISTRAR,-,Revoke C-102
